@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="QSSAFApp.MainPage"
+    Title="QSSAF">
+  <VerticalStackLayout Padding="24" Spacing="16">
+    <Label Text="QSSAF — Lightweight QR Scanner" FontSize="24" FontAttributes="Bold"/>
+    <Label Text="Scan QR codes, score risk, and explain decisions." FontSize="14"/>
+    <Button Text="Start Scanning" Clicked="OnScanClicked"/>
+    <Button Text="History" Clicked="OnHistoryClicked"/>
+  </VerticalStackLayout>
+</ContentPage>

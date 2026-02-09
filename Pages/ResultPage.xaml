@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="QSSAFApp.Pages.ResultPage"
+    Title="Scan Result">
+
+  <ScrollView>
+    <VerticalStackLayout Padding="16" Spacing="12">
+
+      <Label Text="URL analysed"
+             FontAttributes="Bold"
+             FontSize="14"/>
+
+      <Label x:Name="UrlLabel"
+             FontSize="13"
+             TextColor="White"/>
+
+      <Label Text="Risk Score"
+             FontAttributes="Bold"
+             FontSize="14"/>
+
+      <Label x:Name="ScoreLabel"
+             FontSize="32"
+             FontAttributes="Bold"
+             TextColor="White"/>
+
+      <Label Text="Risk Category"
+             FontAttributes="Bold"
+             FontSize="14"/>
+
+      <Label x:Name="CategoryLabel"
+             FontSize="18"
+             FontAttributes="Bold"
+             TextColor="White"/>
+
+      <Label Text="Overview"
+             FontAttributes="Bold"
+             FontSize="14"/>
+
+      <Label x:Name="OverviewLabel"
+             FontSize="13"
+             TextColor="White"/>
+
+      <!-- NEW BUTTON BLOCK -->
+      <VerticalStackLayout Spacing="8" Margin="0,16,0,0">
+
+        <Grid ColumnDefinitions="*,*">
+
+          <Button Text="Explain this result"
+                  Grid.Column="0"
+                  HeightRequest="48"
+                  HorizontalOptions="Fill"
+                  Clicked="OnExplainClicked"/>
+
+          <Button Text="Open URL in browser"
+                  Grid.Column="1"
+                  HeightRequest="48"
+                  HorizontalOptions="Fill"
+                  Clicked="OnOpenUrlClicked"/>
+
+        </Grid>
+
+        <Button Text="Back"
+                HeightRequest="64"
+                HorizontalOptions="Fill"
+                BackgroundColor="#4864f6"
+                TextColor="White"
+                Clicked="OnBackClicked"/>
+
+      </VerticalStackLayout>
+
+    </VerticalStackLayout>
+  </ScrollView>
+
+</ContentPage>

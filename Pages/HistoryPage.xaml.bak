@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="QSSAFApp.Pages.HistoryPage"
+    Title="History">
+  <VerticalStackLayout Padding="12" Spacing="8">
+    <Button Text="Export CSV" Clicked="OnExportClicked" HorizontalOptions="End"/>
+    <CollectionView x:Name="HistoryView" ItemsSource="{Binding}">
+      <CollectionView.ItemTemplate>
+        <DataTemplate>
+          <Grid ColumnDefinitions="*,80,100,200" Padding="8">
+            <Label Grid.Column="0" Text="{Binding FinalUri}" LineBreakMode="TailTruncation"/>
+            <Label Grid.Column="1" Text="{Binding Score}" HorizontalTextAlignment="Center"/>
+            <Label Grid.Column="2" Text="{Binding Category}" HorizontalTextAlignment="Center"/>
+            <Label Grid.Column="3" Text="{Binding Timestamp}" />
+          </Grid>
+        </DataTemplate>
+      </CollectionView.ItemTemplate>
+    </CollectionView>
+  </VerticalStackLayout>
+</ContentPage>
